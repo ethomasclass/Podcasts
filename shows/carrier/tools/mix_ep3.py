@@ -61,17 +61,17 @@ cue('e3cue01_previously.mp3',0,T(A,65.2)+2.5,-10,fi=1.5,fo=4.0)                 
 add(M+'cue2_main_theme_40s.mp3',T(A,65.9),T(A,72.1)+10.0-T(A,65.9)+3.0,-4,fi=0.5,fo=3.0) # title, theme in the gap
 cue('e3cue02_the_ledger.mp3',T(A,73.3),T(A,127.5),-10,fi=0.5,fo=2.5)                    # Act 1: eight families
 cue('e3cue03_park_avenue.mp3',T(A,127.7),T(A,145.9)+1.0,-9,fi=1.0,fo=2.5)               # it started again, the first death
-s=T(A,146.6); d=T(A,186.5)-s; f=M+'e3cue04_carving_fork.mp3'
-add(f,s,d,-9,fi=0.5,fo=0.03,ss=max(0,length(f)-0.2-d))                                   # its hard stop lands just before "He ran."
-f=M+'e3cue05_it_was_alive.mp3'; hit=peak_time(f,5,40); s=T(A,221.9)-hit                # the impact hit lands on "typhoid fever"
+s=T(A,146.6); d=T(A,186.6)-0.3-s; f=M+'e3cue04_carving_fork.mp3'
+add(f,s,d,-13,fi=0.5,fo=0.03,ss=max(0,length(f)-0.2-d))                                   # its hard stop lands just before "He ran."
+f=M+'e3cue05_it_was_alive.mp3'; hit=peak_time(f,20,30); s=T(A,221.9)-hit                # the impact hit lands on "typhoid fever"
 ss=max(0,T(A,191.6)-s) if s<T(A,191.6) else 0; s=max(s,T(A,191.6))
-add(f,s,min(T(A,263.6)-s,length(f)-ss),-9,fi=1.5,fo=3.0,ss=ss)
+add(f,s,min(T(A,263.6)-s,length(f)-ss),-13,fi=3.0,fo=3.0,ss=ss)
 cue('e3cue06_third_avenue.mp3',T(A,264.5),T(B,35.3),-11,fi=1.5,fo=2.5)                 # the friend's tenement, the stairs
 cue('e3cue07_the_raid.mp3',T(B,35.5),T(B,116.0),-13,fi=0.3,fo=2.5)                     # Baker, the raid, the ambulance
 cue('e3cue08_bureau.mp3',T(B,116.4),T(B,180.6),-11,fi=1.0,fo=2.5)                      # Children's Bureau aside, hero or villain
 cue('e3cue09_culture_tube.mp3',T(B,180.9),T(C,63.4),-11,fi=1.0,fo=2.5)                  # lab, culture tube, not sick
 cue('e3cue10_north_brother.mp3',T(C,63.6),T(C,118.6),-10,fi=1.5,fo=2.5)                 # what do you do with her, the island
-cue('e3cue11_panic.mp3',T(C,118.7),T(C,164.6),-10,fi=0.5,fo=2.5)                        # Panic of 1907 into "A healthy carrier"
+s=T(C,118.7); d=T(C,155.4)-s; add(M+'e2cue5_the_trail.mp3',s,d,-10,fi=0.8,fo=0.03,ss=64.0-d)  # Panic of 1907; Ep2's Trail cue (no Ep3 Cue 11 download yet), its hard stop lands just before "A healthy carrier"
 s=T(C,164.9); add(M+'cue2_main_theme_40s.mp3',s,END-s,-8,fi=2.0,fo=4.0,loop=True)       # teaser and plug
 # ambience
 add(FX+'bed_kitchen.mp3',T(A,147.0),T(A,185.6)-T(A,147.0),-24,fi=1.5,fo=1.0,loop=True,bus='a')

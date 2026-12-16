@@ -8,7 +8,7 @@ A four-part true crime series about Mary Mallon ("Typhoid Mary"), told as a myst
 |---|---|---|---|
 | 1 | The Summer House | final | `audio/final/Carrier_Ep1_The_Summer_House.mp3` (7:34) |
 | 2 | Every Suspect Has an Alibi | final (Dec 16) | `audio/final/Carrier_Ep2_Every_Suspect_Has_an_Alibi.mp3` (9:01) |
-| 3 | The Woman in the Kitchen | drafted, awaiting review | not recorded |
+| 3 | The Woman in the Kitchen | v1 delivered Dec 16, awaiting Ellis | `audio/final/Carrier_Ep3_The_Woman_in_the_Kitchen.mp3` (11:54) |
 | 4 | Typhoid Mary (1909 to 1938, the verdict) | not written | |
 
 The series plan (`scripts/series_plan.md`) still describes a three-episode Case File; it predates the four-episode version.
@@ -45,12 +45,17 @@ The series plan (`scripts/series_plan.md`) still describes a three-episode Case 
 >
 > Carrier is a true crime series from Chunk History, hosted by Claire Pike.
 
+**Episode 3: The Woman in the Kitchen**
+> Seven of eight families. For ten years, the same fever followed one cook from house to house, and nobody noticed. Now George Soper has her name, and when the fever reaches a mansion on Park Avenue, he walks down to the kitchen to confront her face to face. A carving fork. A chase through a house. A doctor who will not leave without her. And the truth about what was really happening in those kitchens, stranger than any poison.
+>
+> Carrier is a true crime series from Chunk History, hosted by Claire Pike.
+
 ## Folders
 
 - `scripts/`: episode scripts (with music cue prompts and sources) and the series plan.
 - `tts/`: the exact text sent to ElevenLabs (Ep 1, and Ep 2 in two host halves plus Soper's lines).
-- `audio/final/`: finished episodes. `audio/voice/`: Ep 1 voice takes used by the mix (`partA2` = cold open to "In one week", `voiceB` = the middle, `patchB`/`patchC` = re-recorded lines, `plug` = outro). Ep 2: `ep2_hostA`, `ep2_hostB`, `ep2_patch_end` (Claire, Cassidy; the patch is the rewritten laundress-to-name ending) and `ep2_soper` (Soper, voice Denis John `LJnjBDvpLTTrqLL2JPX2`).
-- `music/`: the six Ep 1 Suno cues (cue 2 is the main theme, reused in every episode) and the seven Ep 2 cues (`e2cue*`, prompts in `music/ep2_cue_prompts.md`).
+- `audio/final/`: finished episodes. `audio/voice/`: Ep 1 voice takes used by the mix (`partA2` = cold open to "In one week", `voiceB` = the middle, `patchB`/`patchC` = re-recorded lines, `plug` = outro). Ep 2: `ep2_hostA`, `ep2_hostB`, `ep2_patch_end` (Claire, Cassidy; the patch is the rewritten laundress-to-name ending) and `ep2_soper` (Soper, voice Denis John `LJnjBDvpLTTrqLL2JPX2`). Ep 3: `ep3_hostA/B/C` and `ep3_soper` (Soper is the only voice besides Claire; Claire quotes Baker). Mixed by `tools/mix_ep3.py`.
+- `music/`: the six Ep 1 Suno cues (cue 2 is the main theme, reused in every episode) the seven Ep 2 cues (`e2cue*`, prompts in `music/ep2_cue_prompts.md`) and the Ep 3 cues (`e3cue01`-`e3cue10`, prompts in `music/ep3_cue_prompts.md`; Cue 11 was not downloaded, so Ep 2's Trail cue plays under the Panic of 1907).
 - `sfx/`: ambience beds and one-shots.
 - `cover-art/`: covers A (Kitchen), B (Hallway) and C (Case File) with the Chunk History logo, 3000 px and 1400 px, plus the Flow source images and the HTML used to set the type. No cover has been picked yet.
 - `tools/mix_ep1.py`, `tools/mix_ep2.py`: rebuild Episodes 1 and 2 from the files above (`python3 tools/mix_ep2.py out.mp3`).
