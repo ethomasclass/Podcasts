@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Bebas;src:url(fonts/BebasNeue-Regular.ttf)}
+@font-face{font-family:Anton;src:url(fonts/Anton-Regular.ttf)}
+@font-face{font-family:Oswald;src:url("fonts/Oswald%255Bwght%255D.ttf")}
+@font-face{font-family:Abril;src:url(fonts/AbrilFatface-Regular.ttf)}
+@font-face{font-family:ArchivoBlack;src:url(fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:Courier2;src:url(fonts/CourierPrime-Regular.ttf)}
+@font-face{font-family:Playfair;src:url("fonts/PlayfairDisplay%255Bwght%255D.ttf")}
+body{margin:0;background:#222}
+.c{width:3000px;height:3000px;position:relative;overflow:hidden;display:none}
+.c.on{display:block}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+/* A */
+#A .bg{background-image:url(art/carrier_cover_art_1.jpeg);filter:saturate(.9) contrast(1.05)}
+#A .shade{position:absolute;inset:0;background:linear-gradient(#000e 0%,#000a 26%,#0000 48%,#0000 72%,#000c 100%)}
+#A .t{position:absolute;top:150px;left:0;right:0;text-align:center;font-family:Anton;font-size:720px;letter-spacing:40px;color:#f1e6d2;line-height:1;text-shadow:0 10px 60px #000}
+#A .rule{position:absolute;top:960px;left:50%;width:900px;margin-left:-450px;height:14px;background:#c4161c}
+#A .sub{position:absolute;top:1020px;left:0;right:0;text-align:center;font-family:Oswald;font-weight:500;font-size:96px;letter-spacing:24px;color:#e8d9bd}
+#A .host{position:absolute;bottom:130px;left:0;right:0;text-align:center;font-family:Oswald;font-weight:300;font-size:92px;letter-spacing:18px;color:#d8c8ac}
+#A .host b{font-weight:600;color:#fff}
+/* B */
+#B .bg{background-image:url(art/carrier_cover_art_2.jpeg)}
+#B .shade{position:absolute;inset:0;background:linear-gradient(#0000 55%,#000d 80%,#000 100%)}
+#B .kick{position:absolute;bottom:300px;left:0;right:0;text-align:center;font-family:Oswald;font-weight:500;font-size:84px;letter-spacing:30px;color:#d9e38a}
+#B .t{position:absolute;bottom:470px;left:0;right:0;text-align:center;font-family:Bebas;font-size:760px;letter-spacing:70px;padding-left:70px;color:#eef2c6;line-height:.85}
+#B .tag{position:absolute;bottom:250px;left:0;right:0;text-align:center;font-family:Playfair;font-style:italic;font-size:100px;color:#cfd8a0}
+#B .host{position:absolute;bottom:140px;left:0;right:0;text-align:center;font-family:Oswald;font-weight:400;font-size:74px;letter-spacing:20px;color:#9fa77a}
+/* C */
+#C .bg{background-image:url(art/carrier_cover_art_3.jpeg)}
+#C .t{position:absolute;top:260px;left:1590px;right:60px;font-family:Abril;font-size:300px;line-height:1;color:#1b1311;text-align:left}
+#C .ul{position:absolute;top:610px;left:1600px;width:1240px;height:22px;background:#b3201b}
+#C .kick{position:absolute;top:170px;left:1605px;font-family:ArchivoBlack;font-size:66px;letter-spacing:12px;color:#b3201b}
+#C .t span{color:#b3201b}
+#C .stamp{position:absolute;top:960px;left:1640px;padding:34px 54px;border:14px solid #b3201b;color:#b3201b;font-family:ArchivoBlack;font-size:96px;letter-spacing:8px;transform:rotate(-4deg);line-height:1.15}
+#C .desc{position:absolute;top:1560px;left:1620px;right:140px;font-family:Courier2;font-size:92px;line-height:1.3;color:#2a1f1a}
+#C .host{position:absolute;bottom:160px;left:1620px;font-family:ArchivoBlack;font-size:90px;letter-spacing:6px;color:#1b1311}
+#C .host span{color:#b3201b}
+</style></head><body>
+<div class="c" id="A"><div class="bg"></div><div class="shade"></div>
+ <div class="t">CARRIER</div><div class="rule"></div>
+ <div class="sub">A TRUE CRIME STORY · NEW YORK, 1906</div>
+ <div class="host">HOSTED BY <b>CLAIRE PIKE</b></div></div>
+<div class="c" id="B"><div class="bg"></div><div class="shade"></div>
+ <div class="kick">SIX FELL SICK. NO ONE SAW IT COMING.</div>
+ <div class="t">CARRIER</div>
+ 
+ <div class="host">WITH CLAIRE PIKE</div></div>
+<div class="c" id="C"><div class="bg"></div>
+ <div class="kick">A TRUE CRIME PODCAST</div><div class="t">Carrier</div><div class="ul"></div>
+ <div class="stamp">CASE FILE<br>OYSTER BAY 1906</div>
+ <div class="desc">Six people. One house. One kitchen. Nobody was safe.</div>
+ <div class="host">CLAIRE <span>PIKE</span></div></div>
+</body></html>
