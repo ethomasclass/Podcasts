@@ -28,7 +28,8 @@ How a Chunk History podcast episode is made. Times and settings are what worked 
 - Cues sit under only some parts of the episode. Silence makes the music hit harder when it comes in.
 - Each cue's prompt lists Style, Exclude styles, Structure, and where it comes in and goes out. The Ep 1 prompts are in `shows/carrier/scripts/ep1_the_summer_house.md` under "Music cues and Suno prompts".
 - Length = the spoken words the cue sits under, plus about 5 seconds. The main theme is 40 seconds.
-- Suno settings: v6.1, Advanced, Instrumental on, custom duration. Make 2 versions and keep the better one.
+- Suno settings: v6.1, Advanced, custom duration (it snaps to 5 seconds). Leave the lyrics box free of words for an instrumental: put only the [Instrumental] and section tags there. Make 2 versions and keep the better one.
+- Suno Pro has a monthly download quota (7 left on Dec 16, refreshes Jan 13), so download only the version you will use. If the cue has its own hard stop, line that stop up with the cut line (see `start offset` in `mix_ep2.py`).
 - Suno songs are private, so they can't be fetched by URL. Download each one in the browser (row menu, Download, "Unlock & Download"; MP3 is preselected) and copy it into `shows/<show>/music/`.
 
 ## 4. Sound beds and effects (ElevenLabs SFX)

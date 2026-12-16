@@ -7,7 +7,7 @@ A four-part true crime series about Mary Mallon ("Typhoid Mary"), told as a myst
 | Ep | Title | Script | Audio |
 |---|---|---|---|
 | 1 | The Summer House | final | `audio/final/Carrier_Ep1_The_Summer_House.mp3` (7:34) |
-| 2 | Every Suspect Has an Alibi | approved, updated Dec 16 for word rules | not recorded |
+| 2 | Every Suspect Has an Alibi | final (Dec 16) | `audio/final/Carrier_Ep2_Every_Suspect_Has_an_Alibi.mp3` (8:49) |
 | 3 | The Woman in the Kitchen | drafted, awaiting review | not recorded |
 | 4 | Typhoid Mary (1909 to 1938, the verdict) | not written | |
 
@@ -40,18 +40,24 @@ The series plan (`scripts/series_plan.md`) still describes a three-episode Case 
 >
 > Carrier is a true crime series from Chunk History, hosted by Claire Pike.
 
+**Episode 2: Every Suspect Has an Alibi**
+> Nobody will rent the fever house until someone proves what happened inside it. So the owner hires George Soper, a sanitary engineer who walks into the yellow house in Oyster Bay the way a detective walks into a crime scene. The water. The drains. The milk. The clams. One by one, every suspect has an alibi. Then Soper stops asking what was in the house and starts asking who. And he finds a quiet stranger who came to work in the kitchen three weeks before the fever, and was gone three weeks after.
+>
+> Carrier is a true crime series from Chunk History, hosted by Claire Pike.
+
 ## Folders
 
 - `scripts/`: episode scripts (with music cue prompts and sources) and the series plan.
-- `tts/`: the exact text sent to ElevenLabs for Ep 1.
-- `audio/final/`: finished episodes. `audio/voice/`: Ep 1 voice takes used by the mix (`partA2` = cold open to "In one week", `voiceB` = the middle, `patchB`/`patchC` = re-recorded lines, `plug` = outro).
-- `music/`: the six Suno cues (cue 2 is the main theme, reused in every episode).
+- `tts/`: the exact text sent to ElevenLabs (Ep 1, and Ep 2 in two host halves plus Soper's lines).
+- `audio/final/`: finished episodes. `audio/voice/`: Ep 1 voice takes used by the mix (`partA2` = cold open to "In one week", `voiceB` = the middle, `patchB`/`patchC` = re-recorded lines, `plug` = outro). Ep 2: `ep2_hostA`, `ep2_hostB` (Claire, Cassidy) and `ep2_soper` (Soper, voice Denis John `LJnjBDvpLTTrqLL2JPX2`).
+- `music/`: the six Ep 1 Suno cues (cue 2 is the main theme, reused in every episode) and the five Ep 2 cues (`e2cue*`, prompts in `music/ep2_cue_prompts.md`).
 - `sfx/`: ambience beds and one-shots.
 - `cover-art/`: covers A (Kitchen), B (Hallway) and C (Case File) with the Chunk History logo, 3000 px and 1400 px, plus the Flow source images and the HTML used to set the type. No cover has been picked yet.
-- `tools/mix_ep1.py`: rebuilds Episode 1 from the files above.
+- `tools/mix_ep1.py`, `tools/mix_ep2.py`: rebuild Episodes 1 and 2 from the files above (`python3 tools/mix_ep2.py out.mp3`).
 
 ## Open questions
 
 - Which cover to use.
+- Soper's voice in Ep 2 is Denis John, an older voice (the 1939 writer). Swap it if a younger voice fits better.
 - How old Soper's voice should sound (the 1939 writer, or the 36-year-old in the story). Same question for Baker.
 - Ep 4 script.
